@@ -16,7 +16,7 @@
 
 ### outras ferramentas que eu utilizo:
 <div style="display: inline_block"><br/>
-    <img align="center" alt="git-workflow" src="https://img.shields.io/badge/Git_Workflow-F05032?style=for-the-badge&logo=git&logoColor=white"/>
     <img align="center" alt="intellij" src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white"/>
-    <img align="center" alt="git" src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white"/>
+    <img align="center" alt="git-workflow" src="https://img.shields.io/badge/Git_Workflow-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+    <img align="center" alt="github" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </div>
